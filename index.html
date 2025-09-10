@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./main.css">
+    <title>Тестовое с заголовками</title>
+</head>
+<body>
+    <h1>Я такой один на странице потому что я h1 "Hello World"</h1>
+    <h2 style="color: red;">Заголовок h2 с инлайновым стилем (красный) "Hello World"</h2>
+    <h3>Заголовок h3 c отдельно подключенным файлом CSS (голубой) "Hello World"</h3>
+    <h4>Заголовок h4 со стилизацией инлайн <span style="color: rgba(182, 192, 35, 0.89);">"Hello World"</span> </h4>
+    <h5>Заголовок h5 со стилизацией с помощью класса <span class="hello">"Hello World"</span> </h5>
+    <h6>Hello World</h6>
+</body>
+    <script>
+        function colorizeText(text) {
+            const colors = ['#0096FF','#000000']; 
+            let result = '';
+            
+            for (let i = 0; i < text.length; i++) {
+                const char = text[i];
+                
+                if (char === ' ') {
+                    result += ' ';
+                } else {
+                    const colorIndex = i % 2;
+                    result += `<span style="color: ${colors[colorIndex]}">${char}</span>`;
+                }
+            }
+            
+            return result;
+        }
+
+        const textElement = document.querySelector('h6');
+        const originalText = textElement.textContent;
+        textElement.innerHTML = colorizeText(originalText);
+    </script>
+</html>

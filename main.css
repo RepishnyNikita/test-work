@@ -1,0 +1,26 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  width: 100%;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  justify-items: center;
+  background-color: rgb(138, 138, 146);
+}
+
+h3 {
+  color: #00b7eb;
+}
+
+.hello {
+  color: brown;
+}
+
+h6 {
+  margin: 0;
+  font-size: 5rem;
+}
